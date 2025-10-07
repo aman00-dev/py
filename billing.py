@@ -217,7 +217,7 @@ class Bill_App:
         m6_txt = Entry(F6, width=18, textvariable=self.cold_drinks_tax, font='arial 10 bold', bd=7, relief=GROOVE)
         m6_txt.grid(row=2, column=3, padx=18, pady=1)
 
-    # =======Buttons-======================================
+    # =======Buttons-====================================
         btn_f = Frame(F6, bd=7, relief=GROOVE)
         btn_f.place(x=760, width=580, height=105)
 
